@@ -1,0 +1,22 @@
+# ninja log v5
+2	4442	1750061736533349419	src/CMakeFiles/mprpc.dir/rpcprovider.cc.o	1f70c74080ede627
+2	3493	1750061735565368137	src/CMakeFiles/mprpc.dir/mprpcapplication.cc.o	6325b423af1eec5d
+5	3893	1750061735984360036	example/callee/CMakeFiles/provider.dir/__/friend.pb.cc.o	459279bf809515d5
+3	3905	1749358799882653740	example/callee/CMakeFiles/provider.dir/__/user.pb.cc.o	c7316d86b5f4ab65
+4544	5888	1750061737976321512	../bin/provider	5b221b58d5b9a94f
+2	601	1750061732688423759	src/CMakeFiles/mprpc.dir/mprpcconfig.cc.o	3ae6644b60dfd628
+763	4507	1750061736593348259	example/caller/CMakeFiles/contumer.dir/__/friend.pb.cc.o	45e5775b6b82a4e4
+4	3858	1749358799834655742	example/caller/CMakeFiles/contumer.dir/__/user.pb.cc.o	cfef1e848ec34e9d
+2	173	1754046196192676887	build.ninja	1221646d8289c6e9
+3	763	1750061732857420492	src/CMakeFiles/mprpc.dir/mprpccontroller.cc.o	94dea07d2f271142
+4544	5778	1750061737864323678	../bin/contumer	4434d9373d4b3d47
+2	4210	1750061736303353867	src/CMakeFiles/mprpc.dir/rpcheader.pb.cc.o	bee45775e8745484
+3	3930	1749358799907652698	example/callee/CMakeFiles/provider.dir/userservice.cc.o	2bd222fe5e00e7bd
+3	34	0	clean	ca91ab860e8b0f7a
+4	3800	1750061735891361834	example/callee/CMakeFiles/provider.dir/friendservice.cc.o	1d0167b8424d9c48
+601	3825	1750061735917361331	example/caller/CMakeFiles/contumer.dir/callfriendservice.cc.o	18ffa37afc23480
+2	3849	1750061735941360867	src/CMakeFiles/mprpc.dir/mprpcchannel.cc.o	8dd61b20f05bdf1d
+3	960	1750061733052416723	src/CMakeFiles/mprpc.dir/logger.cc.o	3292cce6dcc4cd9d
+4442	4544	1750061736626347621	../lib/libmprpc.a	fd225458f5983056
+3	3666	1750061735756364444	src/CMakeFiles/mprpc.dir/zookeeperutil.cc.o	b01045c1fdac295d
+3	3408	1749358799386674419	example/caller/CMakeFiles/contumer.dir/calluserservice.cc.o	579ba1f72e84ff05

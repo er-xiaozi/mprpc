@@ -1,0 +1,62 @@
+[
+{
+  "directory": "/home/lwj/Desktop/mprpc/build",
+  "command": "/usr/bin/g++-12 -DTHREADED -I/home/lwj/Desktop/mprpc/src/include -I/home/lwj/Desktop/mprpc/example -I/usr/local/include/zookeeper -g -o src/CMakeFiles/mprpc.dir/mprpcapplication.cc.o -c /home/lwj/Desktop/mprpc/src/mprpcapplication.cc",
+  "file": "/home/lwj/Desktop/mprpc/src/mprpcapplication.cc"
+},
+{
+  "directory": "/home/lwj/Desktop/mprpc/build",
+  "command": "/usr/bin/g++-12 -DTHREADED -I/home/lwj/Desktop/mprpc/src/include -I/home/lwj/Desktop/mprpc/example -I/usr/local/include/zookeeper -g -o src/CMakeFiles/mprpc.dir/mprpcconfig.cc.o -c /home/lwj/Desktop/mprpc/src/mprpcconfig.cc",
+  "file": "/home/lwj/Desktop/mprpc/src/mprpcconfig.cc"
+},
+{
+  "directory": "/home/lwj/Desktop/mprpc/build",
+  "command": "/usr/bin/g++-12 -DTHREADED -I/home/lwj/Desktop/mprpc/src/include -I/home/lwj/Desktop/mprpc/example -I/usr/local/include/zookeeper -g -o src/CMakeFiles/mprpc.dir/rpcheader.pb.cc.o -c /home/lwj/Desktop/mprpc/src/rpcheader.pb.cc",
+  "file": "/home/lwj/Desktop/mprpc/src/rpcheader.pb.cc"
+},
+{
+  "directory": "/home/lwj/Desktop/mprpc/build",
+  "command": "/usr/bin/g++-12 -DTHREADED -I/home/lwj/Desktop/mprpc/src/include -I/home/lwj/Desktop/mprpc/example -I/usr/local/include/zookeeper -g -o src/CMakeFiles/mprpc.dir/rpcprovider.cc.o -c /home/lwj/Desktop/mprpc/src/rpcprovider.cc",
+  "file": "/home/lwj/Desktop/mprpc/src/rpcprovider.cc"
+},
+{
+  "directory": "/home/lwj/Desktop/mprpc/build",
+  "command": "/usr/bin/g++-12 -DTHREADED -I/home/lwj/Desktop/mprpc/src/include -I/home/lwj/Desktop/mprpc/example -I/usr/local/include/zookeeper -g -o src/CMakeFiles/mprpc.dir/mprpcchannel.cc.o -c /home/lwj/Desktop/mprpc/src/mprpcchannel.cc",
+  "file": "/home/lwj/Desktop/mprpc/src/mprpcchannel.cc"
+},
+{
+  "directory": "/home/lwj/Desktop/mprpc/build",
+  "command": "/usr/bin/g++-12 -DTHREADED -I/home/lwj/Desktop/mprpc/src/include -I/home/lwj/Desktop/mprpc/example -I/usr/local/include/zookeeper -g -o src/CMakeFiles/mprpc.dir/mprpccontroller.cc.o -c /home/lwj/Desktop/mprpc/src/mprpccontroller.cc",
+  "file": "/home/lwj/Desktop/mprpc/src/mprpccontroller.cc"
+},
+{
+  "directory": "/home/lwj/Desktop/mprpc/build",
+  "command": "/usr/bin/g++-12 -DTHREADED -I/home/lwj/Desktop/mprpc/src/include -I/home/lwj/Desktop/mprpc/example -I/usr/local/include/zookeeper -g -o src/CMakeFiles/mprpc.dir/logger.cc.o -c /home/lwj/Desktop/mprpc/src/logger.cc",
+  "file": "/home/lwj/Desktop/mprpc/src/logger.cc"
+},
+{
+  "directory": "/home/lwj/Desktop/mprpc/build",
+  "command": "/usr/bin/g++-12 -DTHREADED -I/home/lwj/Desktop/mprpc/src/include -I/home/lwj/Desktop/mprpc/example -I/usr/local/include/zookeeper -g -o src/CMakeFiles/mprpc.dir/zookeeperutil.cc.o -c /home/lwj/Desktop/mprpc/src/zookeeperutil.cc",
+  "file": "/home/lwj/Desktop/mprpc/src/zookeeperutil.cc"
+},
+{
+  "directory": "/home/lwj/Desktop/mprpc/build",
+  "command": "/usr/bin/g++-12 -I/home/lwj/Desktop/mprpc/src/include -I/home/lwj/Desktop/mprpc/example -I/usr/local/include/zookeeper -g -o example/callee/CMakeFiles/provider.dir/friendservice.cc.o -c /home/lwj/Desktop/mprpc/example/callee/friendservice.cc",
+  "file": "/home/lwj/Desktop/mprpc/example/callee/friendservice.cc"
+},
+{
+  "directory": "/home/lwj/Desktop/mprpc/build",
+  "command": "/usr/bin/g++-12 -I/home/lwj/Desktop/mprpc/src/include -I/home/lwj/Desktop/mprpc/example -I/usr/local/include/zookeeper -g -o example/callee/CMakeFiles/provider.dir/__/friend.pb.cc.o -c /home/lwj/Desktop/mprpc/example/friend.pb.cc",
+  "file": "/home/lwj/Desktop/mprpc/example/friend.pb.cc"
+},
+{
+  "directory": "/home/lwj/Desktop/mprpc/build",
+  "command": "/usr/bin/g++-12 -I/home/lwj/Desktop/mprpc/src/include -I/home/lwj/Desktop/mprpc/example -I/usr/local/include/zookeeper -g -o example/caller/CMakeFiles/contumer.dir/callfriendservice.cc.o -c /home/lwj/Desktop/mprpc/example/caller/callfriendservice.cc",
+  "file": "/home/lwj/Desktop/mprpc/example/caller/callfriendservice.cc"
+},
+{
+  "directory": "/home/lwj/Desktop/mprpc/build",
+  "command": "/usr/bin/g++-12 -I/home/lwj/Desktop/mprpc/src/include -I/home/lwj/Desktop/mprpc/example -I/usr/local/include/zookeeper -g -o example/caller/CMakeFiles/contumer.dir/__/friend.pb.cc.o -c /home/lwj/Desktop/mprpc/example/friend.pb.cc",
+  "file": "/home/lwj/Desktop/mprpc/example/friend.pb.cc"
+}
+]
